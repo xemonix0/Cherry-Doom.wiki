@@ -16,6 +16,7 @@ version.
 | -nosound | Disable all sound output.  |
 | -save &lt;directory&gt; | Specify a path from which to load and save games. If the directory does not exist then it will automatically be created.  |
 | -shotdir &lt;directory&gt; | Specify a path to save screenshots. If the directory does not exist then it will automatically be created.  |
+| -verbose | Print debugging info with maximum verbosity.  |
 | -version | Print the program version and exit.  |
 
 ## Game start options
@@ -88,6 +89,7 @@ version.
 | -dehout &lt;filename&gt; | Enables verbose dehacked parser logging.  |
 | -dumplumps &lt;wad&gt; | Allow writing predefined lumps out as a WAD.  |
 | -dumptables &lt;wad&gt; | Allow writing generated lumps out as a WAD.  |
+| -force_old_zdoom_nodes | Forces extended (non-GL) ZDoom nodes.  |
 | -noautoload | Disable auto-loading of .wad and .deh files.  |
 | -nocheats | Ignore cheats in dehacked files.  |
 | -nodeh | Avoid loading DEHACKED lumps embedded into WAD files.  |
