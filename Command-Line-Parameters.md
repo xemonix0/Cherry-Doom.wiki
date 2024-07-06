@@ -14,6 +14,7 @@ version.
 | -nomusic | Disable music.  |
 | -nosfx | Disable sound effects.  |
 | -nosound | Disable all sound output.  |
+| -quiet | Print with minimum verbosity.  |
 | -save &lt;directory&gt; | Specify a path from which to load and save games. If the directory does not exist then it will automatically be created.  |
 | -shotdir &lt;directory&gt; | Specify a path to save screenshots. If the directory does not exist then it will automatically be created.  |
 | -verbose | Print debugging info with maximum verbosity.  |
@@ -85,6 +86,7 @@ version.
 | -bex &lt;files&gt; | Alias for -deh.  |
 | -bexout &lt;filename&gt; | Alias for -dehout.  |
 | -blockmap | Forces a (re-)building of the BLOCKMAP lumps for loaded maps.  |
+| -bsp | Forces rebuilding of nodes.  |
 | -deh &lt;files&gt; | Load the given dehacked/bex patch(es).  |
 | -dehout &lt;filename&gt; | Enables verbose dehacked parser logging.  |
 | -dumplumps &lt;wad&gt; | Allow writing predefined lumps out as a WAD.  |
@@ -104,12 +106,12 @@ version.
 | -fastdemo &lt;demo&gt; | Plays the given demo as fast as possible.  |
 | -levelstat | Write level statistics upon exit to levelstat.txt  |
 | -longtics | Record a high resolution "Doom 1.91" demo.  |
+| -longtics | Play with low turning resolution to emulate demo recording.  |
 | -maxdemo &lt;size&gt; | Sets the initial size of the demo recording buffer (KiB). This is no longer a hard limit, and the buffer will expand if the given limit is exceeded.  |
 | -playdemo &lt;demo&gt; | Play back the demo named demo.lmp.  |
 | -record &lt;demo&gt; | Record a demo named demo.lmp.  |
 | -recordfrom &lt;s&gt; &lt;demo&gt; | Record a demo, loading from the given save slot. Equivalent to -loadgame &lt;s&gt; -record &lt;demo&gt;.  |
 | -recordfromto &lt;demo1&gt; &lt;demo2&gt; | Allows continuing &lt;demo1&gt; after it ends or when the user presses the join demo key, the result getting saved as &lt;demo2&gt;. Equivalent to -playdemo &lt;demo1&gt; -record &lt;demo2&gt;.  |
-| -shorttics | Play with low turning resolution to emulate demo recording.  |
 | -skipsec &lt;min:sec&gt; | Skip min:sec time during viewing of the demo. "-warp &lt;x&gt; -skipsec &lt;min:sec&gt;" will skip min:sec time on level x.  |
 | -strict | Sets compatibility and cosmetic settings according to DSDA rules.  |
 | -timedemo &lt;demo&gt; | Play back the demo named demo.lmp, determining the framerate of the screen.  |
