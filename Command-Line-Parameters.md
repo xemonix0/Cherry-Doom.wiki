@@ -35,7 +35,7 @@ version.
 | -nomonsters | Disable monsters.  |
 | -pistolstart | Enables automatic pistol starts on each level.  |
 | -respawn | Monsters respawn after being killed.  |
-| -skill &lt;skill&gt; | Set the game skill, 1-5 (1: easiest, 5: hardest). A skill of 0 disables all monsters only in -complevel vanilla.  |
+| -skill &lt;skill&gt; | Set the game skill, 1-6 (1: easiest, 5: hardest, 6: custom). A skill of 0 disables all monsters only in -complevel vanilla.  |
 | -speed &lt;n&gt; | Increase or decrease game speed, percentage of normal.  |
 | -turbo &lt;x&gt; | Turbo mode.  The player's speed is multiplied by x%.  If unspecified, x defaults to 200.  Values are rounded up to 10 and down to 400.  |
 | -warp &lt;x&gt; &lt;y&gt;\|&lt;xy&gt; | Start a game immediately, warping to ExMy (Doom 1) or MAPxy (Doom 2).  |
